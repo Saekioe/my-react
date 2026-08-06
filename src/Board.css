@@ -1,0 +1,130 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Agbalumo&family=Climate+Crisis:YEAR@1979&family=Ingrid+Darling&family=Inika:wght@400;700&family=Lobster+Two:ital,wght@0,400;0,700;1,400;1,700&family=Poetsen+One&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Agbalumo&family=Climate+Crisis:YEAR@1979&family=Geist:ital,wght@0,100..900;1,100..900&family=Ingrid+Darling&family=Inika:wght@400;700&family=Lobster+Two:ital,wght@0,400;0,700;1,400;1,700&family=Poetsen+One&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Agbalumo&family=Climate+Crisis:YEAR@1979&family=Geist:ital,wght@0,100..900;1,100..900&family=Great+Vibes&family=Ingrid+Darling&family=Inika:wght@400;700&family=Lobster+Two:ital,wght@0,400;0,700;1,400;1,700&family=Poetsen+One&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Agbalumo&family=Climate+Crisis:YEAR@1979&family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Geist:ital,wght@0,100..900;1,100..900&family=Great+Vibes&family=Ingrid+Darling&family=Inika:wght@400;700&family=Lobster+Two:ital,wght@0,400;0,700;1,400;1,700&family=Poetsen+One&display=swap');
+
+
+
+.main{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1;
+}
+
+.div1{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    margin-top: 0;
+    position: relative;
+    
+    height: 900px;
+    width: 30%;
+}
+
+p{
+    font-family: geist;
+    font-size: 15px;
+    margin-top: 95px;
+    color: #E2637A;
+    letter-spacing: 1px;
+}
+
+.div2{
+    display: flex;
+    flex-direction: row;
+    position: absolute;
+    margin-top: 110px;
+}
+
+.div3{
+    display: flex;
+    flex-direction: row;
+    
+    margin-top: 0;
+    position: absolute;
+    margin-top: 150px;
+}
+
+
+h1{
+    font-family: fraunces;
+    margin-left: 15px;
+    padding-top: 0;
+    margin-top: 0;
+    font-size: 60px;
+}
+
+.two{
+    font-size: 62px;
+    
+    font-family: fraunces;
+    color: #B8395A;
+    text-decoration: italic;
+}
+
+.but1{
+    background-color: #d0e2a1;
+    border-radius: 20px;
+    border: none;
+    height: 30px;
+    margin-top: 30px;
+    margin-left: 5px;
+    width: 90px;
+    font-family: geist;
+
+}
+
+h5{
+    font-size: 20px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: #6e6e6e;
+}
+
+.div4{
+    display: flex;
+    flex-direction: row;
+    position: absolute;
+    margin-top: 80px;
+}
+
+.info{
+    width: 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-top: 50px;
+    font-family: geist;
+    margin-left: 30px;
+    margin-right: 40px;
+}
+
+.infoP{
+    font-family: fraunces;
+    position: absolute;
+    color: #000000;
+    font-size: 17px;
+    margin-top: 240px;
+}
+
+.info2{
+    position: absolute;
+    color: #B8395A;
+    font-size: 13px;
+    margin-top: 270px;
+}
+
+.div5{
+    display: flex;
+    flex-direction: row;
+    position: absolute;
+    margin-top: 300px;
+    border: 1px solid #B8395A;
+    height: 1px;
+    width: 100%;
+}
